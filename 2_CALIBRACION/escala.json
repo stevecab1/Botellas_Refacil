@@ -1,0 +1,28 @@
+{
+ "cm_por_px": 0.029484,
+ "px_por_cm": 33.916,
+ "factor_correccion": 0.81,
+ "medido": {
+  "distancia_px": 678.33,
+  "centimetros": 20.0,
+  "punto_1": [
+   682,
+   573
+  ],
+  "punto_2": [
+   1360,
+   594
+  ]
+ },
+ "camara": {
+  "indice": 0,
+  "ancho": 1920,
+  "alto": 1080,
+  "foco": 100.0,
+  "formato": "MJPG"
+ },
+ "ancho_visible_cm": 56.61,
+ "alto_visible_cm": 31.84,
+ "nota": "Valido mientras no se muevan la camara ni la pala, y mientras se capture a esta misma resolucion y con este mismo foco.",
+ "nota_correccion": "factor_correccion compensa el margen de la caja YOLO y la posicion de la camara. Calculado con 5 botellas reales (2026-12-07). Si recalibras la camara, pon 1.0 y mide de nuevo."
+}

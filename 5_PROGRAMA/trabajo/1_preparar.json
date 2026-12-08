@@ -1,0 +1,128 @@
+{
+  "a_mano": 171,
+  "faltan": 215,
+  "control": 28,
+  "no_calzan": [],
+  "control_no_calzan": [
+    "botella_sanluis_1000_27.3_1_1_025.jpg"
+  ],
+  "varias_cajas": [],
+  "por_formato": {
+    "7up_1250": [
+      6,
+      10
+    ],
+    "acuarius_3000": [
+      6,
+      9
+    ],
+    "acuarius_500": [
+      6,
+      6
+    ],
+    "bbdos_1500": [
+      6,
+      6
+    ],
+    "bbdos_500": [
+      6,
+      5
+    ],
+    "benedictino_1500": [
+      6,
+      6
+    ],
+    "benedictino_2500": [
+      6,
+      6
+    ],
+    "benedictino_500": [
+      6,
+      4
+    ],
+    "cachantun_2500": [
+      6,
+      4
+    ],
+    "cachantun_600": [
+      6,
+      4
+    ],
+    "cachantunmas_1600": [
+      6,
+      6
+    ],
+    "cocacola_1500": [
+      6,
+      6
+    ],
+    "cocacola_3000": [
+      6,
+      6
+    ],
+    "cocacola_591": [
+      6,
+      12
+    ],
+    "delvalle_400": [
+      6,
+      9
+    ],
+    "drinkingwater_500": [
+      6,
+      6
+    ],
+    "gatorade_1000": [
+      6,
+      11
+    ],
+    "gatorade_500": [
+      6,
+      10
+    ],
+    "kemxtreme_1500": [
+      6,
+      7
+    ],
+    "limonsoda_600": [
+      6,
+      9
+    ],
+    "liv_500": [
+      6,
+      9
+    ],
+    "manantial_600": [
+      6,
+      9
+    ],
+    "pepsi_250": [
+      6,
+      9
+    ],
+    "pepsi_600": [
+      6,
+      7
+    ],
+    "powerade_600": [
+      6,
+      7
+    ],
+    "sanprieto_1500": [
+      3,
+      5
+    ],
+    "vital_600": [
+      6,
+      9
+    ],
+    "vital_990": [
+      6,
+      8
+    ],
+    "whatts_1500": [
+      6,
+      10
+    ]
+  }
+}

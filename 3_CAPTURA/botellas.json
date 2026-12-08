@@ -1,0 +1,234 @@
+[
+ {
+  "formato": "7up_1250",
+  "marca": "7up",
+  "ml": 1250,
+  "detalle": "bebida",
+  "g_con_tapa": 41.4,
+  "g_sin_tapa": 39.6
+ },
+ {
+  "formato": "acuarius_3000",
+  "marca": "acuarius",
+  "ml": 3000,
+  "detalle": "agua con sabor",
+  "g_con_tapa": 61.8,
+  "g_sin_tapa": 59.5
+ },
+ {
+  "formato": "acuarius_500",
+  "marca": "acuarius",
+  "ml": 500,
+  "detalle": "agua",
+  "g_con_tapa": 24.65,
+  "g_sin_tapa": 22.55
+ },
+ {
+  "formato": "bbdos_1500",
+  "marca": "bbdos",
+  "ml": 1500,
+  "detalle": "agua",
+  "g_con_tapa": 51.6,
+  "g_sin_tapa": 49.1
+ },
+ {
+  "formato": "bbdos_500",
+  "marca": "bbdos",
+  "ml": 500,
+  "detalle": "agua",
+  "g_con_tapa": 26.0,
+  "g_sin_tapa": 23.6
+ },
+ {
+  "formato": "benedictino_1500",
+  "marca": "benedictino",
+  "ml": 1500,
+  "detalle": "jugo",
+  "g_con_tapa": 42.35,
+  "g_sin_tapa": 40.15
+ },
+ {
+  "formato": "benedictino_2500",
+  "marca": "benedictino",
+  "ml": 2500,
+  "detalle": "agua",
+  "g_con_tapa": 60.5,
+  "g_sin_tapa": 58.4
+ },
+ {
+  "formato": "benedictino_500",
+  "marca": "benedictino",
+  "ml": 500,
+  "detalle": "agua",
+  "g_con_tapa": 23.1,
+  "g_sin_tapa": 21.2
+ },
+ {
+  "formato": "cachantun_2500",
+  "marca": "cachantun",
+  "ml": 2500,
+  "detalle": "agua",
+  "g_con_tapa": 51.6,
+  "g_sin_tapa": 49.65
+ },
+ {
+  "formato": "cachantun_600",
+  "marca": "cachantun",
+  "ml": 600,
+  "detalle": "agua",
+  "g_con_tapa": 22.2,
+  "g_sin_tapa": 20.5
+ },
+ {
+  "formato": "cachantunmas_1600",
+  "marca": "cachantunmas",
+  "ml": 1600,
+  "detalle": "agua con sabor",
+  "g_con_tapa": 42.4,
+  "g_sin_tapa": 40.4
+ },
+ {
+  "formato": "cocacola_1500",
+  "marca": "cocacola",
+  "ml": 1500,
+  "detalle": "bebida",
+  "g_con_tapa": 42.45,
+  "g_sin_tapa": 40.1
+ },
+ {
+  "formato": "cocacola_3000",
+  "marca": "cocacola",
+  "ml": 3000,
+  "detalle": "bebida",
+  "g_con_tapa": 60.3,
+  "g_sin_tapa": 58.05
+ },
+ {
+  "formato": "cocacola_591",
+  "marca": "cocacola",
+  "ml": 591,
+  "detalle": "bebida",
+  "g_con_tapa": 24.0,
+  "g_sin_tapa": 21.7
+ },
+ {
+  "formato": "delvalle_400",
+  "marca": "delvalle",
+  "ml": 400,
+  "detalle": "jugo",
+  "g_con_tapa": 39.4,
+  "g_sin_tapa": 36.4
+ },
+ {
+  "formato": "drinkingwater_500",
+  "marca": "drinkingwater",
+  "ml": 500,
+  "detalle": "agua",
+  "g_con_tapa": 10.5,
+  "g_sin_tapa": 9.8
+ },
+ {
+  "formato": "gatorade_1000",
+  "marca": "gatorade",
+  "ml": 1000,
+  "detalle": "isotonica",
+  "g_con_tapa": 52.8,
+  "g_sin_tapa": 46.8
+ },
+ {
+  "formato": "gatorade_500",
+  "marca": "gatorade",
+  "ml": 500,
+  "detalle": "isotonica",
+  "g_con_tapa": 36.7,
+  "g_sin_tapa": 33.5
+ },
+ {
+  "formato": "kemxtreme_1500",
+  "marca": "kemxtreme",
+  "ml": 1500,
+  "detalle": "bebida",
+  "g_con_tapa": 41.5,
+  "g_sin_tapa": 39.6
+ },
+ {
+  "formato": "limonsoda_600",
+  "marca": "limonsoda",
+  "ml": 600,
+  "detalle": "bebida",
+  "g_con_tapa": 22.9,
+  "g_sin_tapa": 20.8
+ },
+ {
+  "formato": "liv_500",
+  "marca": "liv",
+  "ml": 500,
+  "detalle": "agua",
+  "g_con_tapa": 20.4,
+  "g_sin_tapa": 18.9
+ },
+ {
+  "formato": "manantial_600",
+  "marca": "manantial",
+  "ml": 600,
+  "detalle": "agua",
+  "g_con_tapa": 22.8,
+  "g_sin_tapa": 20.9
+ },
+ {
+  "formato": "pepsi_250",
+  "marca": "pepsi",
+  "ml": 250,
+  "detalle": "bebida",
+  "g_con_tapa": 18.2,
+  "g_sin_tapa": 16.1
+ },
+ {
+  "formato": "pepsi_600",
+  "marca": "pepsi",
+  "ml": 600,
+  "detalle": "bebida",
+  "g_con_tapa": 23.2,
+  "g_sin_tapa": 21.4
+ },
+ {
+  "formato": "powerade_600",
+  "marca": "powerade",
+  "ml": 600,
+  "detalle": "isotonica",
+  "g_con_tapa": 32.7,
+  "g_sin_tapa": 27.4
+ },
+ {
+  "formato": "sanprieto_1500",
+  "marca": "sanprieto",
+  "ml": 1500,
+  "detalle": "jugo",
+  "g_con_tapa": 41.1,
+  "g_sin_tapa": 39.1
+ },
+ {
+  "formato": "vital_600",
+  "marca": "vital",
+  "ml": 600,
+  "detalle": "agua",
+  "g_con_tapa": 16.8,
+  "g_sin_tapa": 15.0
+ },
+ {
+  "formato": "vital_990",
+  "marca": "vital",
+  "ml": 990,
+  "detalle": "agua",
+  "g_con_tapa": 31.7,
+  "g_sin_tapa": 27.4
+ },
+ {
+  "formato": "whatts_1500",
+  "marca": "whatts",
+  "ml": 1500,
+  "detalle": "jugo",
+  "g_con_tapa": 72.3,
+  "g_sin_tapa": 68.6
+ }
+]

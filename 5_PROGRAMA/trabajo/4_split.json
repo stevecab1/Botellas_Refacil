@@ -1,0 +1,58 @@
+{
+  "train": {
+    "formatos": [
+      "7up_1250",
+      "acuarius_3000",
+      "acuarius_500",
+      "bbdos_1500",
+      "bbdos_500",
+      "benedictino_500",
+      "cachantun_2500",
+      "cachantun_600",
+      "cocacola_1500",
+      "cocacola_591",
+      "drinkingwater_500",
+      "gatorade_1000",
+      "gatorade_500",
+      "limonsoda_600",
+      "liv_500",
+      "pepsi_600",
+      "powerade_600",
+      "sanprieto_1500",
+      "vital_600",
+      "vital_990",
+      "whatts_1500"
+    ],
+    "fotos": 279,
+    "con_tapa": 139,
+    "sin_tapa": 140
+  },
+  "val": {
+    "formatos": [
+      "cachantunmas_1600",
+      "delvalle_400",
+      "kemxtreme_1500",
+      "pepsi_250"
+    ],
+    "fotos": 24,
+    "con_tapa": 12,
+    "sin_tapa": 12
+  },
+  "test": {
+    "formatos": [
+      "benedictino_1500",
+      "benedictino_2500",
+      "cocacola_3000",
+      "manantial_600"
+    ],
+    "fotos": 24,
+    "con_tapa": 12,
+    "sin_tapa": 12
+  },
+  "control": {
+    "fotos": 28,
+    "con_tapa": 15,
+    "sin_tapa": 13
+  },
+  "propagadas_sin_usar": 56
+}

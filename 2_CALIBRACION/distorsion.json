@@ -1,0 +1,56 @@
+{
+ "medidas": [
+  {
+   "posicion": "izquierda",
+   "px": 673.71,
+   "punto_1": [
+    366,
+    528
+   ],
+   "punto_2": [
+    1039,
+    559
+   ],
+   "centro_x": 702,
+   "foto": "distorsion_izquierda.jpg"
+  },
+  {
+   "posicion": "centro",
+   "px": 676.54,
+   "punto_1": [
+    726,
+    547
+   ],
+   "punto_2": [
+    1402,
+    574
+   ],
+   "centro_x": 1064,
+   "foto": "distorsion_centro.jpg"
+  },
+  {
+   "posicion": "derecha",
+   "px": 684.32,
+   "punto_1": [
+    1005,
+    585
+   ],
+   "punto_2": [
+    1689,
+    606
+   ],
+   "centro_x": 1347,
+   "foto": "distorsion_derecha.jpg"
+  }
+ ],
+ "variacion_pct": 1.564,
+ "referencia_centro_px": 676.54,
+ "cm_por_px_calibrado": 0.029484,
+ "camara": {
+  "indice": 0,
+  "ancho": 1920,
+  "alto": 1080,
+  "foco": 100.0,
+  "formato": "MJPG"
+ }
+}

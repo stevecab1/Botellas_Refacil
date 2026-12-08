@@ -1,0 +1,297 @@
+{
+ "sesion": "sesion_20261124_1425",
+ "nota": "BOTELLAS DE CONTROL - no entran al entrenamiento. 3 botellas que NO estan en el catalogo de 29, usadas solo para probar el detector con botellas nunca vistas. 'benedictino_1500' aqui es una botella fisica distinta de la del catalogo (peso 36/38.4 vs 40.15/42.35). Json reconstruido el 2026-11-24 desde los archivos reales.",
+ "es_control": true,
+ "fotos": 28,
+ "camara": {
+  "ancho": 1920,
+  "alto": 1080,
+  "foco": 100.0,
+  "exposicion": -7.0,
+  "balance_auto": false,
+  "formato": "MJPG",
+  "indice": 0
+ },
+ "fotos_detalle": [
+  {
+   "archivo": "botella_benedictino_1500_36_1_0_002.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 36.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_1500_36_1_0_010.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 36.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 10
+  },
+  {
+   "archivo": "botella_benedictino_1500_36_1_0_011.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 36.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 11
+  },
+  {
+   "archivo": "botella_benedictino_1500_36_1_0_012.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 36.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 12
+  },
+  {
+   "archivo": "botella_benedictino_1500_38.4_1_1_003.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 38.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_1500_38.4_1_1_020.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 38.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 20
+  },
+  {
+   "archivo": "botella_benedictino_1500_38.4_1_1_021.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 38.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 21
+  },
+  {
+   "archivo": "botella_benedictino_1500_38.4_1_1_022.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 38.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 22
+  },
+  {
+   "archivo": "botella_benedictino_1500_38.4_1_1_023.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 38.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 23
+  },
+  {
+   "archivo": "botella_bilz_250_16.1_1_0_001.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_bilz_250_16.1_1_0_010.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 10
+  },
+  {
+   "archivo": "botella_bilz_250_16.1_1_0_011.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 11
+  },
+  {
+   "archivo": "botella_bilz_250_16.1_1_0_012.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 12
+  },
+  {
+   "archivo": "botella_bilz_250_17.9_1_1_003.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 17.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_bilz_250_17.9_1_1_020.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 17.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 20
+  },
+  {
+   "archivo": "botella_bilz_250_17.9_1_1_021.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 17.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 21
+  },
+  {
+   "archivo": "botella_bilz_250_17.9_1_1_022.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 17.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 22
+  },
+  {
+   "archivo": "botella_bilz_250_17.9_1_1_023.jpg",
+   "formato": "bilz_250",
+   "marca": "bilz",
+   "ml": 250,
+   "gramos": 17.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 23
+  },
+  {
+   "archivo": "botella_sanluis_1000_25.5_1_0_001.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 25.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_sanluis_1000_25.5_1_0_010.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 25.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 10
+  },
+  {
+   "archivo": "botella_sanluis_1000_25.5_1_0_011.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 25.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 11
+  },
+  {
+   "archivo": "botella_sanluis_1000_25.5_1_0_012.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 25.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 12
+  },
+  {
+   "archivo": "botella_sanluis_1000_27.3_1_1_004.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 27.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_sanluis_1000_27.3_1_1_022.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 27.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 22
+  },
+  {
+   "archivo": "botella_sanluis_1000_27.3_1_1_023.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 27.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 23
+  },
+  {
+   "archivo": "botella_sanluis_1000_27.3_1_1_024.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 27.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 24
+  },
+  {
+   "archivo": "botella_sanluis_1000_27.3_1_1_025.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 27.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 25
+  },
+  {
+   "archivo": "botella_sanluis_1000_27.3_1_1_026.jpg",
+   "formato": "sanluis_1000",
+   "marca": "sanluis",
+   "ml": 1000,
+   "gramos": 27.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 26
+  }
+ ]
+}

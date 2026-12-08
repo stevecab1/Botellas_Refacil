@@ -1,0 +1,27 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+env/
+
+# ===== Archivos comprimidos (redundantes) =====
+*.zip
+
+# ===== Modelos base YOLO (re-descargables) =====
+5_PROGRAMA/yolo11n.pt
+
+# ===== Resultados del experimento de embeddings (descartado) =====
+7_DATOS_PESO/embeddings.npz
+7_DATOS_PESO/modelo_peso.joblib
+
+# ===== Cachés =====
+*.cache
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/

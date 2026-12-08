@@ -1,0 +1,15 @@
+# ReFácil - Detector de botellas PET
+# Python 3.10+ recomendado
+# Instalar: pip install -r requirements.txt
+
+# Detección y visión
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Lectura de Excel (catálogo de botellas)
+openpyxl>=3.1.0
+
+# Entrenamiento de regresor (opcional, solo si se re-entrena)
+scikit-learn>=1.3.0
+joblib>=1.3.0

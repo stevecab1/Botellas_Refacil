@@ -1,0 +1,247 @@
+{
+ "opencv": "5.0.0",
+ "sistema": "Windows",
+ "camara": 1,
+ "camaras_detectadas": [
+  [
+   0,
+   640,
+   480
+  ],
+  [
+   1,
+   640,
+   480
+  ]
+ ],
+ "informes": [
+  {
+   "backend": "DirectShow",
+   "resoluciones": [
+    {
+     "ancho": 640,
+     "alto": 480,
+     "fps": 15.0,
+     "aspecto": 1.333,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\0640x0480.jpg"
+    },
+    {
+     "ancho": 800,
+     "alto": 600,
+     "fps": 10.0,
+     "aspecto": 1.333,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\0800x0600.jpg"
+    },
+    {
+     "ancho": 1280,
+     "alto": 720,
+     "fps": 10.0,
+     "aspecto": 1.778,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\1280x0720.jpg"
+    },
+    {
+     "ancho": 1280,
+     "alto": 960,
+     "fps": 22.2,
+     "aspecto": 1.333,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\1280x0960.jpg"
+    },
+    {
+     "ancho": 1920,
+     "alto": 1080,
+     "fps": 15.0,
+     "aspecto": 1.778,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\1920x1080.jpg"
+    },
+    {
+     "ancho": 2560,
+     "alto": 1440,
+     "fps": 15.0,
+     "aspecto": 1.778,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\2560x1440.jpg"
+    },
+    {
+     "ancho": 3840,
+     "alto": 2160,
+     "fps": 14.9,
+     "aspecto": 1.778,
+     "muestra": "C:\\Users\\steve\\OneDrive\\Desktop\\UCN\\Semestre 8\\Gestion de Proyectos IA\\Camara Nueva 4K\\1_DIAGNOSTICO\\muestras\\3840x2160.jpg"
+    }
+   ],
+   "controles": {
+    "enfoque automatico": {
+     "soportado": true,
+     "inicial": 2.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 2.0
+      },
+      {
+       "pedido": 1,
+       "leido": 1.0
+      }
+     ],
+     "motivo": ""
+    },
+    "foco manual": {
+     "soportado": true,
+     "inicial": 101.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 0.0
+      },
+      {
+       "pedido": 100,
+       "leido": 100.0
+      },
+      {
+       "pedido": 255,
+       "leido": 255.0
+      }
+     ],
+     "motivo": ""
+    },
+    "exposicion automatica": {
+     "soportado": false,
+     "motivo": "no disponible (devuelve -1)"
+    },
+    "exposicion manual": {
+     "soportado": true,
+     "inicial": -7.0,
+     "lecturas": [
+      {
+       "pedido": -7,
+       "leido": -7.0
+      },
+      {
+       "pedido": -5,
+       "leido": -5.0
+      },
+      {
+       "pedido": -3,
+       "leido": -3.0
+      }
+     ],
+     "motivo": ""
+    },
+    "balance de blancos auto": {
+     "soportado": true,
+     "inicial": 0.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 0.0
+      },
+      {
+       "pedido": 1,
+       "leido": 1.0
+      }
+     ],
+     "motivo": ""
+    },
+    "temperatura de color": {
+     "soportado": false,
+     "inicial": 4.0,
+     "lecturas": [
+      {
+       "pedido": 3000,
+       "leido": 4.0
+      },
+      {
+       "pedido": 5000,
+       "leido": 4.0
+      },
+      {
+       "pedido": 6500,
+       "leido": 4.0
+      }
+     ],
+     "motivo": "acepta la orden pero no cambia"
+    },
+    "brillo": {
+     "soportado": false,
+     "inicial": 5.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 0.0
+      },
+      {
+       "pedido": 64,
+       "leido": 0.0
+      },
+      {
+       "pedido": 128,
+       "leido": 0.0
+      }
+     ],
+     "motivo": "acepta la orden pero no cambia"
+    },
+    "contraste": {
+     "soportado": false,
+     "inicial": 10.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 0.0
+      },
+      {
+       "pedido": 32,
+       "leido": 0.0
+      },
+      {
+       "pedido": 64,
+       "leido": 0.0
+      }
+     ],
+     "motivo": "acepta la orden pero no cambia"
+    },
+    "saturacion": {
+     "soportado": false,
+     "inicial": 10.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 0.0
+      },
+      {
+       "pedido": 64,
+       "leido": 0.0
+      },
+      {
+       "pedido": 128,
+       "leido": 0.0
+      }
+     ],
+     "motivo": "acepta la orden pero no cambia"
+    },
+    "ganancia": {
+     "soportado": true,
+     "inicial": 0.0,
+     "lecturas": [
+      {
+       "pedido": 0,
+       "leido": 0.0
+      },
+      {
+       "pedido": 50,
+       "leido": 50.0
+      },
+      {
+       "pedido": 100,
+       "leido": 100.0
+      }
+     ],
+     "motivo": ""
+    },
+    "zoom": {
+     "soportado": false,
+     "motivo": "no disponible (devuelve -1)"
+    }
+   },
+   "formato": "MJPG (forzado)"
+  }
+ ]
+}

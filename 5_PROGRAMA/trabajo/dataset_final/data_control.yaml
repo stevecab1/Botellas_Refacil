@@ -1,0 +1,4 @@
+train: C:/Users/steve/OneDrive/Desktop/UCN/Semestre 8/Gestion de Proyectos IA/Camara Nueva 4K/5_PROGRAMA/trabajo/dataset_final/train/images
+val: C:/Users/steve/OneDrive/Desktop/UCN/Semestre 8/Gestion de Proyectos IA/Camara Nueva 4K/5_PROGRAMA/trabajo/control/images
+nc: 2
+names: ['botella_con_tapa', 'botella_sin_tapa']

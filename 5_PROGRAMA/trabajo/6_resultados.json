@@ -1,0 +1,159 @@
+{
+  "test": {
+    "resumen": {
+      "fotos": 24,
+      "deteccion": 1.0,
+      "tapa": 0.958,
+      "iou_medio": 0.823,
+      "ms_por_foto": 154.3
+    },
+    "yolo": {
+      "mAP50": 0.985,
+      "mAP50_95": 0.668,
+      "precision": 0.941,
+      "recall": 0.982
+    },
+    "por_formato": {
+      "benedictino_1500": {
+        "fotos": 6,
+        "deteccion": 1.0,
+        "tapa": 1.0,
+        "iou_medio": 0.828,
+        "ms_por_foto": 85.1
+      },
+      "benedictino_2500": {
+        "fotos": 6,
+        "deteccion": 1.0,
+        "tapa": 1.0,
+        "iou_medio": 0.809,
+        "ms_por_foto": 86.8
+      },
+      "cocacola_3000": {
+        "fotos": 6,
+        "deteccion": 1.0,
+        "tapa": 1.0,
+        "iou_medio": 0.818,
+        "ms_por_foto": 160.2
+      },
+      "manantial_600": {
+        "fotos": 6,
+        "deteccion": 1.0,
+        "tapa": 0.833,
+        "iou_medio": 0.836,
+        "ms_por_foto": 166.8
+      }
+    },
+    "fallas": [
+      {
+        "foto": "botella_manantial_600_20.9_1_0_001.jpg",
+        "formato": "manantial_600",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.782,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 356.6
+      }
+    ]
+  },
+  "control": {
+    "resumen": {
+      "fotos": 28,
+      "deteccion": 1.0,
+      "tapa": 0.786,
+      "iou_medio": 0.852,
+      "ms_por_foto": 105.8
+    },
+    "yolo": {
+      "mAP50": 0.73,
+      "mAP50_95": 0.539,
+      "precision": 0.843,
+      "recall": 0.808
+    },
+    "por_formato": {
+      "benedictino_1500": {
+        "fotos": 9,
+        "deteccion": 1.0,
+        "tapa": 0.778,
+        "iou_medio": 0.841,
+        "ms_por_foto": 86.3
+      },
+      "bilz_250": {
+        "fotos": 9,
+        "deteccion": 1.0,
+        "tapa": 1.0,
+        "iou_medio": 0.862,
+        "ms_por_foto": 89.2
+      },
+      "sanluis_1000": {
+        "fotos": 10,
+        "deteccion": 1.0,
+        "tapa": 0.6,
+        "iou_medio": 0.852,
+        "ms_por_foto": 169.2
+      }
+    },
+    "fallas": [
+      {
+        "foto": "botella_benedictino_1500_36_1_0_011.jpg",
+        "formato": "benedictino_1500",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.818,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 78.6
+      },
+      {
+        "foto": "botella_benedictino_1500_36_1_0_012.jpg",
+        "formato": "benedictino_1500",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.836,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 70.6
+      },
+      {
+        "foto": "botella_sanluis_1000_25.5_1_0_001.jpg",
+        "formato": "sanluis_1000",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.88,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 154.6
+      },
+      {
+        "foto": "botella_sanluis_1000_25.5_1_0_010.jpg",
+        "formato": "sanluis_1000",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.829,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 161.3
+      },
+      {
+        "foto": "botella_sanluis_1000_25.5_1_0_011.jpg",
+        "formato": "sanluis_1000",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.836,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 340.8
+      },
+      {
+        "foto": "botella_sanluis_1000_27.3_1_1_025.jpg",
+        "formato": "sanluis_1000",
+        "real": 1,
+        "pred": 0,
+        "iou": 0.829,
+        "detecto": true,
+        "tapa_ok": false,
+        "ms": 171.1
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "total": 215,
+  "aceptadas": 212,
+  "revisar": 3,
+  "confianza_min": 0.3826994299888611,
+  "confianza_media": 0.7553251053011695,
+  "modelo_opinaba_otra_tapa": 36,
+  "dudosas": [
+    {
+      "foto": "botella_bbdos_500_26_1_1_002.jpg",
+      "motivo": "tamano raro (ancho -1%, alto +21%)"
+    },
+    {
+      "foto": "botella_pepsi_250_16.1_1_0_002.jpg",
+      "motivo": "tamano raro (ancho -0%, alto +23%)"
+    },
+    {
+      "foto": "botella_pepsi_250_16.1_1_0_004.jpg",
+      "motivo": "tamano raro (ancho +3%, alto +29%)"
+    }
+  ]
+}
