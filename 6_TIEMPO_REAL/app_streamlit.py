@@ -77,24 +77,25 @@ st.sidebar.markdown("**ReFácil** — Grupo A05")
 st.sidebar.markdown("GPIA · UCN 2026-02")
 
 
-# ── Layout principal ──────────────────────────────────
+# ── Layout principal (video arriba a ancho completo, info abajo) ──
 st.title("♻️ ReFácil — Detector de Botellas PET")
 
-col_video, col_info = st.columns([3, 2])
+st.subheader("📹 Feed en vivo")
+placeholder_video = st.empty()
 
-with col_info:
+# Info en columnas debajo del video
+col_veredicto, col_metricas = st.columns([1, 1])
+
+with col_veredicto:
     st.subheader("📊 Último veredicto")
     placeholder_veredicto = st.empty()
 
-    st.subheader("📋 Historial de detecciones")
-    placeholder_tabla = st.empty()
-
+with col_metricas:
     st.subheader("📈 Resumen")
     placeholder_metricas = st.empty()
 
-with col_video:
-    st.subheader("📹 Feed en vivo")
-    placeholder_video = st.empty()
+st.subheader("📋 Historial de detecciones")
+placeholder_tabla = st.empty()
 
 
 # ── Mostrar métricas acumuladas ───────────────────────
