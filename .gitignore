@@ -1,0 +1,41 @@
+# Entorno virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache YOLO
+*.cache
+
+# Base de datos local (se genera sola)
+*.db
+*.db-shm
+*.db-wal
+
+# Peso base YOLO (descargable con pip install ultralytics)
+yolo11n.pt
+
+# Corridas antiguas de prueba
+runs/
+
+# Carpeta docs vacía
+docs/
+
+# Dataset: zip redundante y backup viejo
+entrenamiento/dataset/test.zip
+entrenamiento/dataset/backup_4clases/
+
+# Checkpoints intermedios de entrenamiento (solo best.pt importa)
+entrenamiento/resultados_*/weights/epoch*.pt
+entrenamiento/resultados_*/weights/last.pt
+
+# Experimento con latas (no es parte del entregable actual)
+entrenamiento/resultados_botella_lata/
+
+# Modelo experimental de latas (no se usa)
+app/modelo/Modelo_latas_botellas.pt
+
+# Export de RoboFlow (pesado, no necesario)
+datos/roboflow_export/

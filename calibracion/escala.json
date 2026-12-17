@@ -1,0 +1,29 @@
+{
+ "cm_por_px": 0.030206,
+ "px_por_cm": 33.106,
+ "factor_alto": 0.80,
+ "factor_ancho": 0.62,
+ "medido": {
+  "distancia_px": 662.13,
+  "centimetros": 20.0,
+  "punto_1": [
+   784,
+   561
+  ],
+  "punto_2": [
+   1446,
+   574
+  ]
+ },
+ "camara": {
+  "indice": 0,
+  "ancho": 1920,
+  "alto": 1080,
+  "foco": 97.0,
+  "formato": "MJPG"
+ },
+ "ancho_visible_cm": 57.99,
+ "alto_visible_cm": 32.62,
+ "nota": "Calibrado a ~40cm. factor_alto=0.80 (33cm real midio 29 con 0.70). factor_ancho=0.62 (8cm real midio 10, 6cm midio 8.1 con 0.80).",
+ "nota_correccion": "factor_alto: subir si la altura sale baja, bajar si sale alta. factor_ancho: subir si el ancho sale bajo, bajar si sale alto."
+}
