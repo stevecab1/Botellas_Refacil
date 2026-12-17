@@ -448,6 +448,14 @@ def seccion_en_vivo(con):
     camara = cv2.VideoCapture(indice_camara)
     camara.set(cv2.CAP_PROP_FRAME_WIDTH, 1920)
     camara.set(cv2.CAP_PROP_FRAME_HEIGHT, 1080)
+    # Escalar cm_por_px si la cámara real tiene menor resolución
+    ancho_real = camara.get(cv2.CAP_PROP_FRAME_WIDTH)
+    ancho_calib = 1920  # resolución con la que se calibró
+    if cm_por_px and ancho_real and ancho_real != ancho_calib:
+        factor_res = ancho_calib / ancho_real
+        cm_por_px *= factor_res
+        seguidor.cm_por_px = cm_por_px
+        st.info(f"Cámara a {int(ancho_real)}px — cm/px ajustado a {cm_por_px:.6f}")
     if not camara.isOpened():
         st.error("No se pudo abrir la camara %d." % indice_camara)
         st.session_state.camara_activa = False
