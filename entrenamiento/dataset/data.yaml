@@ -1,7 +1,7 @@
-path: C:/Users/steve/OneDrive/Desktop/UCN/Semestre 8/Gestion de Proyectos IA/ReFacil_v2/entrenamiento/dataset
+path: .
 train: train/images
 val: valid/images
 test: test/images
 
-nc: 3
-names: ['botella_con_tapa', 'botella_sin_tapa', 'lata']
+nc: 2
+names: ['botella_con_tapa', 'botella_sin_tapa']

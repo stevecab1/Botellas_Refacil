@@ -1,0 +1,3877 @@
+{
+ "sesion": "sesion_20261124_1140",
+ "nota": "Inventario reconstruido el 2026-11-24 desde el contenido real de la carpeta. El registro original solo tenia las fotos de una sesion; aqui estan todas, incluidas las copiadas despues.",
+ "fotos": 386,
+ "camara": {
+  "ancho": 1920,
+  "alto": 1080,
+  "foco": 100.0,
+  "exposicion": -7.0,
+  "balance_auto": false,
+  "formato": "MJPG",
+  "indice": 0
+ },
+ "escala_usada": 0.029484,
+ "fotos_detalle": [
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_001.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_002.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_003.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_004.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_005.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_006.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_7up_1250_39.6_1_0_007.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_001.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_002.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_003.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_004.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_005.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_006.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_007.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_008.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_7up_1250_41.4_1_1_009.jpg",
+   "formato": "7up_1250",
+   "marca": "7up",
+   "ml": 1250,
+   "gramos": 41.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 9
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_001.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_002.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_003.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_004.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_005.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_006.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_007.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_008.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_acuarius_3000_59.5_1_0_009.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 59.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 9
+  },
+  {
+   "archivo": "botella_acuarius_3000_61.8_1_1_001.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 61.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_acuarius_3000_61.8_1_1_002.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 61.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_acuarius_3000_61.8_1_1_003.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 61.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_acuarius_3000_61.8_1_1_004.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 61.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_acuarius_3000_61.8_1_1_005.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 61.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_acuarius_3000_61.8_1_1_006.jpg",
+   "formato": "acuarius_3000",
+   "marca": "acuarius",
+   "ml": 3000,
+   "gramos": 61.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_acuarius_500_22.55_1_0_001.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 22.55,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_acuarius_500_22.55_1_0_002.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 22.55,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_acuarius_500_22.55_1_0_003.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 22.55,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_acuarius_500_22.55_1_0_004.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 22.55,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_acuarius_500_22.55_1_0_005.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 22.55,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_acuarius_500_22.55_1_0_006.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 22.55,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_acuarius_500_24.65_1_1_001.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 24.65,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_acuarius_500_24.65_1_1_002.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 24.65,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_acuarius_500_24.65_1_1_003.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 24.65,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_acuarius_500_24.65_1_1_004.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 24.65,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_acuarius_500_24.65_1_1_005.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 24.65,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_acuarius_500_24.65_1_1_006.jpg",
+   "formato": "acuarius_500",
+   "marca": "acuarius",
+   "ml": 500,
+   "gramos": 24.65,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_bbdos_1500_49.1_1_0_001.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 49.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_bbdos_1500_49.1_1_0_002.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 49.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_bbdos_1500_49.1_1_0_003.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 49.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_bbdos_1500_49.1_1_0_004.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 49.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_bbdos_1500_49.1_1_0_005.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 49.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_bbdos_1500_49.1_1_0_006.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 49.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_bbdos_1500_51.6_1_1_001.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_bbdos_1500_51.6_1_1_002.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_bbdos_1500_51.6_1_1_003.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_bbdos_1500_51.6_1_1_004.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_bbdos_1500_51.6_1_1_005.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_bbdos_1500_51.6_1_1_006.jpg",
+   "formato": "bbdos_1500",
+   "marca": "bbdos",
+   "ml": 1500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_0_007.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_0_008.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_0_009.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 9
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_0_010.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 10
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_0_011.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 11
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_1_001.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_1_002.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_1_003.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_1_004.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_1_005.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_bbdos_500_26_1_1_006.jpg",
+   "formato": "bbdos_500",
+   "marca": "bbdos",
+   "ml": 500,
+   "gramos": 26.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_benedictino_1500_40.15_1_0_001.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 40.15,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_benedictino_1500_40.15_1_0_002.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 40.15,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_1500_40.15_1_0_003.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 40.15,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_1500_40.15_1_0_004.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 40.15,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_benedictino_1500_40.15_1_0_005.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 40.15,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_benedictino_1500_40.15_1_0_006.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 40.15,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_benedictino_1500_42.35_1_1_001.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 42.35,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_benedictino_1500_42.35_1_1_002.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 42.35,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_1500_42.35_1_1_003.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 42.35,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_1500_42.35_1_1_004.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 42.35,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_benedictino_1500_42.35_1_1_005.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 42.35,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_benedictino_1500_42.35_1_1_006.jpg",
+   "formato": "benedictino_1500",
+   "marca": "benedictino",
+   "ml": 1500,
+   "gramos": 42.35,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_benedictino_2500_58.4_1_0_001.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 58.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_benedictino_2500_58.4_1_0_002.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 58.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_2500_58.4_1_0_003.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 58.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_2500_58.4_1_0_004.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 58.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_benedictino_2500_58.4_1_0_005.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 58.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_benedictino_2500_58.4_1_0_006.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 58.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_benedictino_2500_60.5_1_1_001.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 60.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_benedictino_2500_60.5_1_1_002.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 60.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_2500_60.5_1_1_003.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 60.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_2500_60.5_1_1_004.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 60.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_benedictino_2500_60.5_1_1_005.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 60.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_benedictino_2500_60.5_1_1_006.jpg",
+   "formato": "benedictino_2500",
+   "marca": "benedictino",
+   "ml": 2500,
+   "gramos": 60.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_benedictino_500_21.2_1_0_001.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 21.2,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_benedictino_500_21.2_1_0_002.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 21.2,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_500_21.2_1_0_003.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 21.2,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_500_21.2_1_0_004.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 21.2,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_benedictino_500_21.2_1_0_005.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 21.2,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_benedictino_500_23.1_1_1_001.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 23.1,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_benedictino_500_23.1_1_1_002.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 23.1,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_benedictino_500_23.1_1_1_003.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 23.1,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_benedictino_500_23.1_1_1_004.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 23.1,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_benedictino_500_23.1_1_1_005.jpg",
+   "formato": "benedictino_500",
+   "marca": "benedictino",
+   "ml": 500,
+   "gramos": 23.1,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantun_2500_49.65_1_0_001.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 49.65,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cachantun_2500_49.65_1_0_002.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 49.65,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cachantun_2500_49.65_1_0_003.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 49.65,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cachantun_2500_49.65_1_0_004.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 49.65,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cachantun_2500_49.65_1_0_005.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 49.65,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantun_2500_51.6_1_1_001.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cachantun_2500_51.6_1_1_002.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cachantun_2500_51.6_1_1_003.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cachantun_2500_51.6_1_1_004.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cachantun_2500_51.6_1_1_005.jpg",
+   "formato": "cachantun_2500",
+   "marca": "cachantun",
+   "ml": 2500,
+   "gramos": 51.6,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantun_600_20.5_1_0_001.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 20.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cachantun_600_20.5_1_0_002.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 20.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cachantun_600_20.5_1_0_003.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 20.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cachantun_600_20.5_1_0_004.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 20.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cachantun_600_20.5_1_0_005.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 20.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantun_600_22.2_1_1_001.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 22.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cachantun_600_22.2_1_1_002.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 22.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cachantun_600_22.2_1_1_003.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 22.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cachantun_600_22.2_1_1_004.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 22.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cachantun_600_22.2_1_1_005.jpg",
+   "formato": "cachantun_600",
+   "marca": "cachantun",
+   "ml": 600,
+   "gramos": 22.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_40.4_1_0_001.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 40.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_40.4_1_0_002.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 40.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_40.4_1_0_003.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 40.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_40.4_1_0_004.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 40.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_40.4_1_0_005.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 40.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_40.4_1_0_006.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 40.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_42.4_1_1_001.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 42.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_42.4_1_1_002.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 42.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_42.4_1_1_003.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 42.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_42.4_1_1_004.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 42.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_42.4_1_1_005.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 42.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cachantunmas_1600_42.4_1_1_006.jpg",
+   "formato": "cachantunmas_1600",
+   "marca": "cachantunmas",
+   "ml": 1600,
+   "gramos": 42.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_1500_40.1_1_0_001.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 40.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cocacola_1500_40.1_1_0_002.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 40.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cocacola_1500_40.1_1_0_003.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 40.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cocacola_1500_40.1_1_0_004.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 40.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cocacola_1500_40.1_1_0_005.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 40.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cocacola_1500_40.1_1_0_006.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 40.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_1500_42.45_1_1_001.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 42.45,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cocacola_1500_42.45_1_1_002.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 42.45,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cocacola_1500_42.45_1_1_003.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 42.45,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cocacola_1500_42.45_1_1_004.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 42.45,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cocacola_1500_42.45_1_1_005.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 42.45,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cocacola_1500_42.45_1_1_006.jpg",
+   "formato": "cocacola_1500",
+   "marca": "cocacola",
+   "ml": 1500,
+   "gramos": 42.45,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_3000_58.05_1_0_001.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 58.05,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cocacola_3000_58.05_1_0_002.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 58.05,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cocacola_3000_58.05_1_0_003.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 58.05,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cocacola_3000_58.05_1_0_004.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 58.05,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cocacola_3000_58.05_1_0_005.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 58.05,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cocacola_3000_58.05_1_0_006.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 58.05,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_3000_60.3_1_1_001.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 60.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cocacola_3000_60.3_1_1_002.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 60.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cocacola_3000_60.3_1_1_003.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 60.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cocacola_3000_60.3_1_1_004.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 60.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cocacola_3000_60.3_1_1_005.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 60.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cocacola_3000_60.3_1_1_006.jpg",
+   "formato": "cocacola_3000",
+   "marca": "cocacola",
+   "ml": 3000,
+   "gramos": 60.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_001.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_002.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_003.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_004.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_005.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_006.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_591_21.7_1_0_007.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 21.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_001.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_002.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_003.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_004.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_005.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_006.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_007.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_008.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_009.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 9
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_010.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 10
+  },
+  {
+   "archivo": "botella_cocacola_591_24_1_1_011.jpg",
+   "formato": "cocacola_591",
+   "marca": "cocacola",
+   "ml": 591,
+   "gramos": 24.0,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 11
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_001.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_002.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_003.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_004.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_005.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_006.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_delvalle_400_36.4_1_0_007.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 36.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_001.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_002.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_003.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_004.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_005.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_006.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_007.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_delvalle_400_39.4_1_1_008.jpg",
+   "formato": "delvalle_400",
+   "marca": "delvalle",
+   "ml": 400,
+   "gramos": 39.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_drinkingwater_500_10.5_1_1_001.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 10.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_drinkingwater_500_10.5_1_1_002.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 10.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_drinkingwater_500_10.5_1_1_003.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 10.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_drinkingwater_500_10.5_1_1_004.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 10.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_drinkingwater_500_10.5_1_1_005.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 10.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_drinkingwater_500_10.5_1_1_006.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 10.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_drinkingwater_500_9.8_1_0_001.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 9.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_drinkingwater_500_9.8_1_0_002.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 9.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_drinkingwater_500_9.8_1_0_003.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 9.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_drinkingwater_500_9.8_1_0_004.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 9.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_drinkingwater_500_9.8_1_0_005.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 9.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_drinkingwater_500_9.8_1_0_006.jpg",
+   "formato": "drinkingwater_500",
+   "marca": "drinkingwater",
+   "ml": 500,
+   "gramos": 9.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_001.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_002.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_003.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_004.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_005.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_006.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_007.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_gatorade_1000_46.8_1_0_008.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 46.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_001.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_002.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_003.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_004.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_005.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_006.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_007.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_008.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_gatorade_1000_52.8_1_1_009.jpg",
+   "formato": "gatorade_1000",
+   "marca": "gatorade",
+   "ml": 1000,
+   "gramos": 52.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 9
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_001.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_002.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_003.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_004.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_005.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_006.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_007.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_gatorade_500_33.5_1_0_008.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 33.5,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_001.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_002.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_003.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_004.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_005.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_006.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_007.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_gatorade_500_36.7_1_1_008.jpg",
+   "formato": "gatorade_500",
+   "marca": "gatorade",
+   "ml": 500,
+   "gramos": 36.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_001.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_002.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_003.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_004.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_005.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_006.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_39.6_1_0_007.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 39.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_41.5_1_1_001.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 41.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_41.5_1_1_002.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 41.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_41.5_1_1_003.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 41.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_41.5_1_1_004.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 41.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_41.5_1_1_005.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 41.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_kemxtreme_1500_41.5_1_1_006.jpg",
+   "formato": "kemxtreme_1500",
+   "marca": "kemxtreme",
+   "ml": 1500,
+   "gramos": 41.5,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_limonsoda_600_20.8_1_0_001.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 20.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_limonsoda_600_20.8_1_0_002.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 20.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_limonsoda_600_20.8_1_0_003.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 20.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_limonsoda_600_20.8_1_0_004.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 20.8,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_0_009.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 9
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_0_010.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 10
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_0_011.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 11
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_001.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_002.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_003.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_004.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_005.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_006.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_007.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_limonsoda_600_22.9_1_1_008.jpg",
+   "formato": "limonsoda_600",
+   "marca": "limonsoda",
+   "ml": 600,
+   "gramos": 22.9,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_001.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_002.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_003.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_004.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_005.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_006.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_liv_500_18.9_1_0_007.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 18.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_001.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_002.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_003.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_004.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_005.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_006.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_007.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_liv_500_20.4_1_1_008.jpg",
+   "formato": "liv_500",
+   "marca": "liv",
+   "ml": 500,
+   "gramos": 20.4,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_001.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_002.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_003.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_004.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_005.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_006.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_007.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_manantial_600_20.9_1_0_008.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 20.9,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_001.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_002.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_003.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_004.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_005.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_006.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_manantial_600_22.8_1_1_007.jpg",
+   "formato": "manantial_600",
+   "marca": "manantial",
+   "ml": 600,
+   "gramos": 22.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_001.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_002.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_003.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_004.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_005.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_006.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_007.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_pepsi_250_16.1_1_0_008.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 16.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_001.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_002.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_003.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_004.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_005.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_006.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_pepsi_250_18.2_1_1_007.jpg",
+   "formato": "pepsi_250",
+   "marca": "pepsi",
+   "ml": 250,
+   "gramos": 18.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_001.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_002.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_003.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_004.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_005.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_006.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_pepsi_600_21.4_1_0_007.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 21.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_pepsi_600_23.2_1_1_001.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 23.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_pepsi_600_23.2_1_1_002.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 23.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_pepsi_600_23.2_1_1_003.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 23.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_pepsi_600_23.2_1_1_004.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 23.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_pepsi_600_23.2_1_1_005.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 23.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_pepsi_600_23.2_1_1_006.jpg",
+   "formato": "pepsi_600",
+   "marca": "pepsi",
+   "ml": 600,
+   "gramos": 23.2,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_powerade_600_27.4_1_0_001.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_powerade_600_27.4_1_0_002.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_powerade_600_27.4_1_0_003.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_powerade_600_27.4_1_0_004.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_powerade_600_27.4_1_0_005.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_0_005.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_001.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_002.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_003.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_004.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_006.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_007.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_powerade_600_32.7_1_1_008.jpg",
+   "formato": "powerade_600",
+   "marca": "powerade",
+   "ml": 600,
+   "gramos": 32.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_001.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_002.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_003.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_004.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_005.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_006.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_007.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_sanprieto_1500_39.1_1_0_008.jpg",
+   "formato": "sanprieto_1500",
+   "marca": "sanprieto",
+   "ml": 1500,
+   "gramos": 39.1,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_001.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_002.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_003.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_004.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_005.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_006.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_vital_600_15_1_0_007.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 15.0,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_001.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_002.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_003.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_004.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_005.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_006.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_007.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_vital_600_16.8_1_1_008.jpg",
+   "formato": "vital_600",
+   "marca": "vital",
+   "ml": 600,
+   "gramos": 16.8,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_001.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_002.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_003.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_004.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_005.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_006.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_vital_990_27.4_1_0_007.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 27.4,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_001.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_002.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_003.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_004.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_005.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_006.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_vital_990_31.7_1_1_007.jpg",
+   "formato": "vital_990",
+   "marca": "vital",
+   "ml": 990,
+   "gramos": 31.7,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_001.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 1
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_002.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 2
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_003.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 3
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_004.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 4
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_005.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 5
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_006.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 6
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_007.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 7
+  },
+  {
+   "archivo": "botella_whatts_1500_68.6_1_0_008.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 68.6,
+   "limpia": 1,
+   "tapa": 0,
+   "num": 8
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_001.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 1
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_002.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 2
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_003.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 3
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_004.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 4
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_005.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 5
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_006.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 6
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_007.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 7
+  },
+  {
+   "archivo": "botella_whatts_1500_72.3_1_1_008.jpg",
+   "formato": "whatts_1500",
+   "marca": "whatts",
+   "ml": 1500,
+   "gramos": 72.3,
+   "limpia": 1,
+   "tapa": 1,
+   "num": 8
+  }
+ ]
+}
